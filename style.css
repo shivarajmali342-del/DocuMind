@@ -1,0 +1,7 @@
+*{box-sizing:border-box}body{font-family:Arial,sans-serif;background:#eef3f8;margin:0;padding:30px;color:#1d2b3a}
+.card{max-width:720px;margin:25px auto;background:white;padding:30px;border-radius:14px;box-shadow:0 8px 28px #18334d18}
+h1{color:#15558a;margin-top:0}p{line-height:1.5}form{display:grid;gap:10px;margin:22px 0}
+label{font-weight:600}input,select{padding:11px;border:1px solid #b9c8d6;border-radius:7px;font-size:15px}
+button{background:#1769aa;color:white;border:0;padding:12px;border-radius:7px;font-size:16px;cursor:pointer}
+button:hover{background:#104e80}.result{background:#eaf5ff;border-left:4px solid #1769aa;padding:15px;margin-top:18px;border-radius:6px}
+.note{font-size:13px;color:#5d6c79}table{border-collapse:collapse;width:100%;margin:10px 0}td,th{padding:9px;border-bottom:1px solid #dce5ec;text-align:left}

@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ title }}</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head><body><main class="card">
+<h1>DocuMind</h1><p>Upload a text-based PDF, then search its contents with a question.</p>
+<form method="post" enctype="multipart/form-data"><label>Choose PDF</label><input type="file" name="pdf" accept=".pdf" required><button>Upload PDF</button></form>
+{% if message %}<div class="result"><p>{{ message }}</p></div>{% endif %}
+<form method="post"><label>Your question</label><input name="question" type="text" placeholder="What is this document about?" required><button>Search document</button></form>
+{% if answer %}<div class="result"><h2>Relevant passages</h2>{% for item in answer %}<p><b>Similarity {{ item.score }}:</b> {{ item.text }}</p>{% endfor %}<p class="note">These are retrieved excerpts, not AI-generated professional advice.</p></div>{% endif %}
+</main></body></html>
